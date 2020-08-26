@@ -27,8 +27,8 @@ Welcome to the archguard.org wiki!
 | eureka-server          | - "8761:8761"              |                            |
 | document-app           | - "18079:8080"             |                            |
 | mysql                  | - "13306:3306"             | - "13308:3306"             |
-| influxdb               | - '8086:8086'              | - '8086:8086'              |
-| grafana                | - '3000:3000'              | - '3000:3000'              |
+| influxdb               | - '8086:8086'              | - '8186:8086'              |
+| grafana                | - '3000:3000'              | - '3100:3000'              |
 
 
 ## Q & A
