@@ -15,7 +15,26 @@ Welcome to the archguard.org wiki!
 * Swagger: http://ec2-68-79-38-105.cn-northwest-1.compute.amazonaws.com.cn:18079/swagger-ui/index.html
 * Jenkins: http://ec2-68-79-38-105.cn-northwest-1.compute.amazonaws.com.cn:8080/
 
-手动更新数据(登录到服务器)
+### Port Mapping
+
+| Service                | Dev Port                   | Prod Port                  |
+|------------------------|----------------------------|----------------------------|
+| dependence_visual      | - "10080:80" - "10443:443" | - "11080:80" - "11443:443" |
+| code-analysis-addition | - "18080:8080"             | - "18180:8080"             |
+| code-analysis-module   | - "18083:8080"             | - "18183:8080"             |
+| code-scanner           | - "18082:8080"             | - "18182:8080"             |
+| eureka-server          | - "8761:8761"              |                            |
+| document-app           | - "18079:8080"             |                            |
+| mysql                  | - "13306:3306"             | - "13308:3306"             |
+| influxdb               | - '8086:8086'              | - '8086:8086'              |
+| grafana                | - '3000:3000'              | - '3000:3000'              |
+
+
+## Q & A
+
+### 如何手动更新数据而绕过代码扫描
+
+需要首先登录到服务器， 然后：
 ```
 cd /home/ec2-user/Dubbo
 curl -sSL http://ec2-68-79-38-105.cn-northwest-1.compute.amazonaws.com.cn:8080/job/code-scanners/lastSuccessfulBuild/artifact/scan_java_bytecode/target/scan_java_bytecode-1.X-jar-with-dependencies.jar -o scan_java_bytecode-1.X-jar-with-dependencies.jar
