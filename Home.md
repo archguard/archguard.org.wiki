@@ -14,6 +14,7 @@ Welcome to the archguard.org wiki!
    * Prod: jdbc:mysql://ec2-68-79-38-105.cn-northwest-1.compute.amazonaws.com.cn:13308/default@default
 * Swagger: http://ec2-68-79-38-105.cn-northwest-1.compute.amazonaws.com.cn:18079/swagger-ui/index.html
 * Jenkins: http://ec2-68-79-38-105.cn-northwest-1.compute.amazonaws.com.cn:8080/
+* Grafana: http://ec2-68-79-38-105.cn-northwest-1.compute.amazonaws.com.cn:3000/d/UGYmetHMk/module-and-package-and-class-metrics?orgId=1
 
 ### Port Mapping
 
