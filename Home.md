@@ -9,6 +9,7 @@ Welcome to the archguard.org wiki!
 * code-scanner 只写
 * code-analysis读数据分析（一级，二级都有）- 但现在report里面的dashboard部分也会写
 * code-addition杂货铺，一个月整理一次，孵化出新的服务（服务体量>1000行）
+   * systemInfo删除时候会清楚相关DB table，所以如果后续添加了表，需要在那里维护一下
 
 
 ## Env Info
